@@ -20,6 +20,15 @@ body{
     animation: MainAnimation 3s ease-in-out normal;
 }
 
+
+.BottomBar{
+    width: 100vw;
+    height: 50px;
+
+    background-color: red;
+    position: absolute;
+    bottom: 0px;
+}
 @keyframes MainAnimation {
     0%{
         rotate: 0deg;
