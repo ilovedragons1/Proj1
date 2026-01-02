@@ -30,12 +30,24 @@ body{
     top: 0px;
 }
 
+
+
+.BottomBar{
+    width: 100vw;
+    height: 50px;
+
+    background-color: red;
+    position: absolute;
+    bottom: 0px;
+}
+
+
 @keyframes MainAnimation {
     0%{
         rotate: 0deg;
     }
 
     100%{
-        rotate: 360deg;
+        rotate: 365deg;
     }
 }
